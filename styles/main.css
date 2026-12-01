@@ -279,6 +279,7 @@ input, select, textarea {
   letter-spacing: -0.02em;
   background: linear-gradient(135deg, #7A1212 0%, #9E1B1B 50%, #C47200 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 

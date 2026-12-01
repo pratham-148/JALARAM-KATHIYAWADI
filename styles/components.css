@@ -13,6 +13,13 @@
   overflow: hidden;
 }
 
+.intro-section {
+  position: relative;
+  background: linear-gradient(180deg, #050403 0%, #150f0a 12%, #fbf7f0 46%, var(--bg-page) 100%) !important;
+  padding-top: 52px;
+  margin-top: -1px;
+}
+
 .hero-banner-card {
   position: relative;
   border-radius: var(--radius-xl);
@@ -46,7 +53,7 @@
   width: 100%;
   height: 100%;
   background: linear-gradient(90deg, rgba(20, 8, 8, 0.92) 0%, rgba(20, 8, 8, 0.82) 48%, rgba(20, 8, 8, 0.46) 100%),
-              linear-gradient(180deg, rgba(20, 8, 8, 0.2) 0%, rgba(20, 8, 8, 0.88) 100%);
+    linear-gradient(180deg, rgba(20, 8, 8, 0.2) 0%, rgba(20, 8, 8, 0.88) 100%);
   z-index: 1;
 }
 
@@ -89,6 +96,7 @@
 .hero-title .highlight-gold {
   background: linear-gradient(90deg, #FDE68A 0%, #F59E0B 50%, #FDE68A 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   display: block;
   font-size: 2.15rem;
@@ -318,10 +326,21 @@
   background: linear-gradient(90deg, #0D9488, #0284C7);
 }
 
-.card-tone-red { background: linear-gradient(180deg, #FFF5F4 0%, #FFFFFF 100%); }
-.card-tone-yellow { background: linear-gradient(180deg, #FFFBF0 0%, #FFFFFF 100%); }
-.card-tone-green { background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%); }
-.card-tone-blue { background: linear-gradient(180deg, #F0FDFA 0%, #FFFFFF 100%); }
+.card-tone-red {
+  background: linear-gradient(180deg, #FFF5F4 0%, #FFFFFF 100%);
+}
+
+.card-tone-yellow {
+  background: linear-gradient(180deg, #FFFBF0 0%, #FFFFFF 100%);
+}
+
+.card-tone-green {
+  background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%);
+}
+
+.card-tone-blue {
+  background: linear-gradient(180deg, #F0FDFA 0%, #FFFFFF 100%);
+}
 
 .quick-card:hover {
   transform: translateY(-7px);
@@ -544,10 +563,18 @@
   margin-bottom: 8px;
 }
 
+.highlight-dish-desc-guj {
+  font-size: 0.88rem;
+  color: var(--text-dark, #2D3748);
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+
 .highlight-dish-desc {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
-  line-height: 1.5;
+  line-height: 1.45;
   margin-bottom: 16px;
   flex: 1;
 }
@@ -808,12 +835,26 @@
   margin-bottom: 6px;
 }
 
-.menu-item-desc {
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  line-height: 1.4;
+.menu-item-guj-desc {
+  font-size: 0.81rem;
+  color: #2D3748;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 3px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.menu-item-desc {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -1110,7 +1151,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: url('../assets/restaurant-ambiance.jpg') center/cover no-repeat;
+  background: url('../assets/media_1789625474528.jpg') center/cover no-repeat;
   opacity: 0.08;
 }
 
@@ -1437,10 +1478,12 @@
   .hero-title {
     font-size: 2.8rem;
   }
+
   .outlets-grid {
     grid-template-columns: 1.2fr 1fr 1fr;
     gap: 18px;
   }
+
   .menu-items-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -1452,44 +1495,55 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 14px;
   }
+
   .strip-item {
     border-right: none;
     padding-right: 0;
   }
+
   .quick-cards-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+
   .occasion-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+
   .highlights-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 18px;
   }
+
   .highlights-grid .highlight-feat-card:first-child {
     grid-column: 1 / -1;
   }
+
   .outlets-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+
   .menu-items-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+
   .purity-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+
   .reviews-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+
   .reviews-grid .review-card:last-child {
     grid-column: 1 / -1;
   }
+
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 32px;
@@ -1500,103 +1554,130 @@
   .hero-section {
     padding: 16px 0 36px;
   }
+
   .hero-banner-card {
     min-height: 420px;
     border-radius: var(--radius-lg);
   }
+
   .hero-content {
     padding: 32px 20px;
   }
+
   .hero-title {
     font-size: clamp(1.85rem, 5.5vw, 2.4rem);
   }
+
   .hero-title .highlight-gold {
     font-size: clamp(1.35rem, 4vw, 1.8rem);
   }
+
   .hero-desc {
     font-size: 0.95rem;
     margin-bottom: 20px;
   }
+
   .hero-highlights-strip-wrapper {
     margin-top: -24px;
     padding: 0 10px;
   }
+
   .hero-highlights-strip {
     grid-template-columns: repeat(2, 1fr);
     padding: 14px 16px;
     gap: 12px;
     border-radius: var(--radius-md);
   }
+
   .strip-item {
     border-right: none !important;
     padding-right: 0 !important;
     gap: 8px;
   }
+
   .strip-item:last-child {
     grid-column: 1 / -1;
     justify-content: center;
   }
+
   .strip-icon {
     width: 38px;
     height: 38px;
     font-size: 1.35rem;
     border-radius: 10px;
   }
+
   .strip-title {
     font-size: 0.8rem;
   }
+
   .strip-desc {
     font-size: 0.68rem;
   }
+
   .menu-subfilters {
     flex-direction: column;
     align-items: stretch;
     gap: 12px;
   }
+
   .search-box-wrapper {
     max-width: 100%;
     width: 100%;
   }
+
   .diet-toggle-group {
     flex-wrap: wrap;
     justify-content: flex-start;
   }
+
   .menu-items-grid {
     grid-template-columns: 1fr;
   }
+
   .highlights-grid {
     grid-template-columns: 1fr;
   }
+
   .highlights-grid .highlight-feat-card:first-child {
     grid-column: auto;
   }
+
   .highlight-img-wrap {
     height: 200px;
   }
+
   .purity-title {
     font-size: 2rem;
   }
+
   .purity-quote {
     font-size: 1rem;
   }
+
   .purity-grid {
     grid-template-columns: 1fr;
   }
+
   .reviews-grid {
     grid-template-columns: 1fr;
   }
+
   .reviews-grid .review-card:last-child {
     grid-column: auto;
   }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }
+
   .footer-bottom-bar {
     flex-direction: column;
     text-align: center;
     gap: 10px;
   }
+
   .section-title {
     font-size: 2rem;
   }
@@ -1606,18 +1687,22 @@
   .hero-banner-card {
     min-height: 380px;
   }
+
   .hero-content {
     padding: 24px 16px;
   }
+
   .hero-blessing-pill {
     font-size: 0.75rem;
     padding: 4px 12px;
   }
+
   .hero-action-buttons {
     flex-direction: column;
     width: 100%;
     gap: 10px;
   }
+
   .btn-hero-primary,
   .btn-hero-secondary {
     width: 100%;
@@ -1626,57 +1711,71 @@
     font-size: 0.9rem;
     min-height: 46px;
   }
+
   .hero-highlights-strip {
     grid-template-columns: 1fr;
     gap: 10px;
     padding: 12px 14px;
   }
+
   .strip-item:last-child {
     grid-column: auto;
     justify-content: flex-start;
   }
+
   .quick-cards-grid {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
   }
+
   .quick-card {
     padding: 16px 12px;
   }
+
   .quick-card-icon-wrap {
     width: 52px;
     height: 52px;
     font-size: 1.6rem;
     margin-bottom: 10px;
   }
+
   .quick-card-title {
     font-size: 0.88rem;
   }
+
   .quick-card-desc {
     font-size: 0.72rem;
   }
+
   .occasion-grid {
     grid-template-columns: 1fr;
     gap: 10px;
   }
+
   .outlet-card {
     padding: 20px 16px;
   }
+
   .outlet-flagship-ribbon {
     font-size: 0.68rem;
     padding: 3px 12px;
     left: 16px;
     top: -12px;
   }
+
   .outlet-card-title {
     font-size: 1.25rem;
   }
+
   .outlet-features-list {
     gap: 4px;
   }
+
   .outlet-feat-chip {
     font-size: 0.68rem;
     padding: 3px 8px;
   }
+
   .btn-outlet-call,
   .btn-outlet-parcel {
     padding: 11px;
@@ -1686,85 +1785,107 @@
     justify-content: center;
     width: 100%;
   }
+
   .btn-outlet-call span {
     white-space: normal;
     text-align: center;
   }
+
   .outlet-sub-actions {
     flex-direction: row;
     gap: 8px;
   }
+
   .btn-outlet-action {
     min-height: 40px;
   }
+
   .menu-category-tabs {
     padding-bottom: 6px;
     gap: 8px;
   }
+
   .category-tab-btn {
     padding: 8px 14px;
     font-size: 0.82rem;
     flex-shrink: 0;
   }
+
   .menu-item-card {
     border-radius: var(--radius-md);
   }
+
   .menu-item-top {
     padding: 12px 14px;
     gap: 12px;
   }
+
   .menu-item-thumb {
     width: 86px;
     height: 86px;
     border-radius: var(--radius-sm);
   }
+
   .menu-item-name {
     font-size: 0.98rem;
     line-height: 1.25;
   }
+
   .menu-item-guj {
     font-size: 0.8rem;
     margin-bottom: 4px;
   }
+
   .menu-item-desc {
     font-size: 0.75rem;
     line-height: 1.35;
   }
+
   .menu-item-bottom {
     padding: 10px 14px;
   }
+
   .item-price {
     font-size: 1.15rem;
   }
+
   .btn-add-dish {
     padding: 8px 14px;
     font-size: 0.82rem;
     min-height: 40px;
     border-radius: var(--radius-full);
   }
+
   .qty-control-box {
     height: 38px;
   }
+
   .btn-qty {
     width: 32px;
     height: 32px;
   }
+
   .section-title {
     font-size: 1.75rem;
   }
+
   .section-tag {
     font-size: 0.72rem;
   }
+
   .purity-section {
     padding: 48px 0;
   }
+
   .bapa-portrait-thumb {
     width: 56px;
     height: 56px;
   }
+
   .purity-title {
     font-size: 1.65rem;
   }
+
   .purity-bottom-text {
     font-size: 0.88rem;
   }
@@ -1775,36 +1896,46 @@
     grid-template-columns: 1fr;
     gap: 8px;
   }
+
   .quick-cards-grid {
     grid-template-columns: 1fr;
     gap: 8px;
   }
+
   .hero-title {
     font-size: 1.6rem;
   }
+
   .hero-title .highlight-gold {
     font-size: 1.15rem;
   }
+
   .section-title {
     font-size: 1.55rem;
   }
+
   .menu-item-top {
     padding: 10px 12px;
     gap: 10px;
   }
+
   .menu-item-thumb {
     width: 76px;
     height: 76px;
   }
+
   .menu-item-name {
     font-size: 0.92rem;
   }
+
   .menu-item-bottom {
     padding: 8px 12px;
   }
+
   .item-price {
     font-size: 1.05rem;
   }
+
   .item-qty-tag {
     font-size: 0.68rem;
   }
@@ -1816,12 +1947,14 @@
    ========================================================================== */
 
 /* Universal Overflow Prevention */
-html, body {
+html,
+body {
   max-width: 100vw;
   overflow-x: clip !important;
 }
 
 @media (max-width: 768px) {
+
   /* Section Headings Responsive */
   .section-head {
     flex-direction: column;
@@ -1878,7 +2011,8 @@ html, body {
   }
 
   .search-input {
-    font-size: 16px !important; /* Prevents auto-zoom in mobile Safari */
+    font-size: 16px !important;
+    /* Prevents auto-zoom in mobile Safari */
     min-height: 46px;
     padding: 12px 16px 12px 44px;
     border-radius: var(--radius-md);
@@ -2002,6 +2136,7 @@ html, body {
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 18px;
   }
+
   .diet-badge-btn {
     padding: 8px 14px;
   }
@@ -2036,6 +2171,7 @@ html, body {
    PERFECT SECTION MARGINS, PADDINGS & FLUID COMPONENT RESPONSIVENESS
    ========================================================================== */
 @media (max-width: 768px) {
+
   /* Section Spacing Precision */
   .quick-cards-section,
   .celebrate-section,
@@ -2118,6 +2254,7 @@ html, body {
 }
 
 @media (max-width: 480px) {
+
   /* Ultra-clean Mobile Spacing */
   .quick-cards-section,
   .celebrate-section,
@@ -2193,5 +2330,909 @@ html, body {
     padding: 6px 10px !important;
     font-size: 0.78rem !important;
     min-height: 38px !important;
+  }
+}
+
+
+/* ==========================================================================
+   3D PERSPECTIVE DISH TUNNEL - HERO BANNER CARD INTEGRATION
+   ========================================================================== */
+
+.hero-banner-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  min-height: 520px;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .hero-banner-grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+    gap: 16px;
+  }
+}
+
+.hero-dish-tunnel-side {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  user-select: none;
+  cursor: grab;
+}
+
+.hero-dish-tunnel-side:active {
+  cursor: grabbing;
+}
+
+.tunnel-badge-header {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(15, 10, 8, 0.82);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  padding: 5px 14px;
+  border-radius: 9999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #fbbf24;
+  backdrop-filter: blur(10px);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f59e0b;
+  box-shadow: 0 0 8px #f59e0b;
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+}
+
+.tunnel-3d-stage {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  perspective: 900px;
+  transform-style: preserve-3d;
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tunnel-scroll-hint {
+  position: absolute;
+  bottom: 16px;
+  z-index: 20;
+  font-size: 0.74rem;
+  color: rgba(251, 191, 36, 0.9);
+  background: rgba(15, 10, 8, 0.72);
+  padding: 4px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  letter-spacing: 0.03em;
+}
+
+.dish-3d-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 175px;
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #1c1917;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  will-change: transform, opacity;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.dish-3d-card:hover,
+.dish-3d-card:focus {
+  border-color: #fbbf24;
+  box-shadow: 0 25px 50px -10px rgba(245, 158, 11, 0.45), 0 0 0 2px rgba(245, 158, 11, 0.7);
+  outline: none;
+}
+
+.dish-3d-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.dish-3d-card:hover .dish-3d-card-img {
+  transform: scale(1.08);
+}
+
+.dish-3d-card-info {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.4) 45%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 12px 14px;
+  pointer-events: none;
+}
+
+.dish-3d-card-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.dish-3d-card-guj {
+  font-size: 0.74rem;
+  color: #fbbf24;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+@media (max-width: 991px) {
+  .hero-dish-tunnel-side {
+    min-height: 380px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+  }
+
+  .tunnel-3d-stage {
+    height: 380px;
+  }
+
+  .dish-3d-card {
+    width: 145px;
+  }
+}
+
+
+/* ==========================================================================
+   3D PERSPECTIVE DISH TUNNEL - DIGITAL MENU INTEGRATION (#menu-section)
+   ========================================================================== */
+
+.menu-view-switcher {
+  display: inline-flex;
+  background: var(--bg-alt, #f5f0eb);
+  padding: 4px;
+  border-radius: var(--radius-full, 9999px);
+  border: 1px solid var(--border-light, #e7e0d8);
+  gap: 4px;
+  align-items: center;
+}
+
+.view-switch-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: var(--radius-full, 9999px);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted, #78716c);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.25s ease;
+}
+
+.view-switch-btn.active {
+  background: #ffffff;
+  color: var(--text-dark, #1c1917);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.view-switch-btn.active-tunnel {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+}
+
+.menu-spotlight-cta {
+  background: linear-gradient(135deg, #1c1917 0%, #292524 100%);
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
+  border-radius: var(--radius-lg, 16px);
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  color: #ffffff;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+  flex-wrap: wrap;
+}
+
+.menu-spotlight-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-spotlight-cta-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.menu-spotlight-cta-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.menu-spotlight-cta-desc {
+  font-size: 0.82rem;
+  color: #a8a29e;
+  margin: 2px 0 0 0;
+}
+
+.btn-menu-launch-3d {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #000000;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-menu-launch-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+}
+
+/* 3D Perspective Tunnel Stage in Menu */
+.menu-tunnel-stage-container {
+  position: relative;
+  width: 100%;
+  height: 580px;
+  border-radius: var(--radius-xl, 24px);
+  overflow: hidden;
+  background: #0c0a09;
+  border: 1.5px solid rgba(245, 158, 11, 0.3);
+  box-shadow: 0 25px 60px -12px rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  user-select: none;
+  cursor: grab;
+  margin-bottom: 32px;
+}
+
+.menu-tunnel-stage-container:active {
+  cursor: grabbing;
+}
+
+.menu-tunnel-bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(245, 158, 11, 0.15) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.menu-tunnel-bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(217, 119, 6, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.menu-tunnel-ring-1 {
+  position: absolute;
+  width: 44vmin;
+  height: 44vmin;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 158, 11, 0.18);
+  pointer-events: none;
+}
+
+.menu-tunnel-ring-2 {
+  position: absolute;
+  width: 72vmin;
+  height: 72vmin;
+  border-radius: 50%;
+  border: 1px dashed rgba(245, 158, 11, 0.12);
+  pointer-events: none;
+}
+
+.menu-tunnel-center-text {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+  padding: 0 20px;
+  max-width: 540px;
+}
+
+.menu-tunnel-badge {
+  font-size: 0.75rem;
+  font-family: monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #fbbf24;
+  margin-bottom: 8px;
+  background: rgba(245, 158, 11, 0.1);
+  padding: 4px 12px;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.menu-tunnel-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  background: linear-gradient(to bottom, #ffffff, #fbbf24 60%, #b45309);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.menu-tunnel-desc {
+  font-size: 0.88rem;
+  color: #d6d3d1;
+  margin-top: 10px;
+  font-weight: 300;
+  max-width: 40ch;
+}
+
+.menu-tunnel-controls-bar {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: auto;
+}
+
+.menu-tunnel-back-btn {
+  background: rgba(28, 25, 23, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.menu-tunnel-back-btn:hover {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+.menu-tunnel-bottom-hint {
+  position: absolute;
+  bottom: 16px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.menu-tunnel-hint-text {
+  font-size: 0.72rem;
+  font-family: monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: rgba(251, 191, 36, 0.8);
+  background: rgba(15, 10, 8, 0.75);
+  padding: 4px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.menu-tunnel-hint-line {
+  width: 1px;
+  height: 20px;
+  background: linear-gradient(to bottom, #f59e0b, transparent);
+}
+
+
+/* ==========================================================================
+   INTRODUCTION SECTION ENHANCEMENTS
+   ========================================================================== */
+
+.intro-header-badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.intro-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(15, 10, 8, 0.75);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ==========================================================================
+   PRIMARY 3D PERSPECTIVE TUNNEL HERO SECTION (TOP ENTRANCE)
+   ========================================================================== */
+
+.main-tunnel-hero {
+  position: relative;
+  width: 100%;
+  height: 90svh;
+  min-height: 580px;
+  max-height: 880px;
+  background: radial-gradient(circle at 50% 50%, #17110c 0%, #0c0907 45%, #050403 100%) !important;
+  color: #ffffff;
+  overflow: hidden;
+  user-select: none;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+.tunnel-hero-stage-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1100px;
+  transform-style: preserve-3d;
+  cursor: grab;
+  background: transparent !important;
+}
+
+/* Seamless Bleed Gradient into Regular Page */
+.tunnel-hero-bottom-blend {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 160px;
+  background: linear-gradient(to bottom, transparent 0%, rgba(5, 4, 3, 0.45) 45%, #050403 100%);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Seamless Section Transition Bridge Pill */
+.tunnel-to-intro-bridge {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.tunnel-merge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 22px;
+  border-radius: 9999px;
+  background: rgba(23, 17, 12, 0.88);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tunnel-merge-pill:hover {
+  background: rgba(245, 158, 11, 0.25);
+  border-color: #f59e0b;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(245, 158, 11, 0.35);
+}
+
+.tunnel-merge-pill .pill-spark {
+  font-size: 0.95rem;
+}
+
+.tunnel-merge-pill .pill-arrow {
+  display: inline-block;
+  font-weight: 900;
+  animation: bounceDown 2s infinite ease-in-out;
+}
+
+@keyframes bounceDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(3px); }
+}
+
+.tunnel-hero-stage-wrap:active {
+  cursor: grabbing;
+}
+
+/* 1. Ambient Warm Auroras & Radiant Glows */
+.tunnel-hero-aura {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(65px);
+  will-change: transform, opacity;
+}
+
+.tunnel-hero-aura.aura-primary {
+  width: 70vmin;
+  height: 70vmin;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(217, 119, 6, 0.1) 42%, transparent 72%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: auraBreath 8s ease-in-out infinite alternate;
+}
+
+.tunnel-hero-aura.aura-secondary {
+  width: 90vmin;
+  height: 90vmin;
+  background: radial-gradient(circle, rgba(180, 83, 9, 0.15) 0%, rgba(120, 53, 15, 0.08) 50%, transparent 75%);
+  top: 48%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+  animation: auraDrift 14s ease-in-out infinite alternate;
+}
+
+@keyframes auraBreath {
+  0% { transform: translate(-50%, -50%) scale(0.92); opacity: 0.65; }
+  100% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.95; }
+}
+
+@keyframes auraDrift {
+  0% { transform: translate(-52%, -48%) scale(0.95); opacity: 0.5; }
+  100% { transform: translate(-48%, -52%) scale(1.1); opacity: 0.85; }
+}
+
+/* 2. Rotating Perspective Speed Spokes / Conic Sunburst */
+.tunnel-hero-speed-rays {
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(245, 158, 11, 0.045) 0deg 4deg, transparent 4deg 15deg);
+  mask-image: radial-gradient(ellipse 65% 65% at 50% 50%, black 25%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 65% 65% at 50% 50%, black 25%, transparent 75%);
+  animation: raysRotate 90s linear infinite;
+  will-change: transform;
+}
+
+@keyframes raysRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 3. Perspective Depth Grid */
+.tunnel-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(251, 191, 36, 0.16) 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+  opacity: 0.55;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 50%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 50%, transparent 100%);
+  animation: gridPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes gridPulse {
+  0% { opacity: 0.35; transform: scale(0.99); }
+  100% { opacity: 0.65; transform: scale(1.01); }
+}
+
+/* 4. Concentric 3D Depth Rings with Motion */
+.tunnel-hero-ring-inner {
+  position: absolute;
+  width: 38vmin;
+  height: 38vmin;
+  border-radius: 50%;
+  border: 1.5px solid rgba(251, 191, 36, 0.35);
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.2), inset 0 0 15px rgba(245, 158, 11, 0.12);
+  pointer-events: none;
+  animation: ringPulseCounter 40s linear infinite;
+  will-change: transform, box-shadow;
+}
+
+.tunnel-hero-ring-mid {
+  position: absolute;
+  width: 58vmin;
+  height: 58vmin;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(245, 158, 11, 0.26);
+  pointer-events: none;
+  animation: ringRotateClockwise 60s linear infinite;
+  will-change: transform;
+}
+
+.tunnel-hero-ring-outer {
+  position: absolute;
+  width: 82vmin;
+  height: 82vmin;
+  border-radius: 50%;
+  border: 1.5px dotted rgba(251, 191, 36, 0.2);
+  pointer-events: none;
+  animation: ringPulseCounter 80s linear infinite;
+  will-change: transform;
+}
+
+@keyframes ringRotateClockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ringPulseCounter {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+/* 5. Floating Animated Chulha Embers / Golden Fireflies */
+.tunnel-hero-embers-wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+  will-change: transform;
+}
+
+.tunnel-ember {
+  position: absolute;
+  bottom: -20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fef08a 0%, #f59e0b 60%, rgba(217, 119, 6, 0.2) 100%);
+  box-shadow: 0 0 8px #fbbf24, 0 0 16px rgba(245, 158, 11, 0.7);
+  opacity: 0;
+  animation: emberRise ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes emberRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.6);
+  }
+  15% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.75;
+    transform: translate3d(var(--ember-drift, 20px), -45vh, 0) scale(1.1);
+  }
+  85% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--ember-drift, 20px) * 1.8), -95vh, 0) scale(0.5);
+  }
+}
+
+/* Respect reduced motion (as per modern-web-guidance) */
+@media (prefers-reduced-motion: reduce) {
+  .tunnel-hero-aura.aura-primary,
+  .tunnel-hero-aura.aura-secondary {
+    animation-duration: 25s;
+  }
+  .tunnel-hero-speed-rays {
+    animation-duration: 300s;
+  }
+  .tunnel-hero-ring-inner,
+  .tunnel-hero-ring-mid,
+  .tunnel-hero-ring-outer {
+    animation-duration: 200s;
+  }
+  .tunnel-hero-grid {
+    animation: none;
+  }
+  .tunnel-ember {
+    animation-duration: 25s;
+    opacity: 0.35;
+  }
+}
+
+.tunnel-hero-content {
+  display: none !important;
+}
+
+.tunnel-hero-cards-plane {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.tunnel-card-item {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(150px, 18vw, 250px);
+  aspect-ratio: 4 / 5;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #1c1917;
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  will-change: transform, opacity;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.tunnel-card-item:hover {
+  border-color: #fbbf24;
+  box-shadow: 0 30px 60px -10px rgba(245, 158, 11, 0.45), 0 0 0 2px rgba(245, 158, 11, 0.7);
+}
+
+.tunnel-card-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.tunnel-card-item:hover img {
+  transform: scale(1.1);
+}
+
+.tunnel-card-item-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 45%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 14px 16px;
+  pointer-events: none;
+}
+
+.tunnel-card-item-title {
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.tunnel-card-item-guj {
+  font-size: clamp(0.72rem, 1vw, 0.82rem);
+  color: #fbbf24;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.tunnel-hero-scroll-prompt {
+  display: none !important;
+}
+
+.tunnel-hero-scroll-prompt .prompt-text {
+  font-size: 0.72rem;
+  font-family: monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: rgba(251, 191, 36, 0.85);
+  background: rgba(15, 10, 8, 0.75);
+  padding: 5px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.tunnel-hero-scroll-prompt .prompt-line {
+  width: 1px;
+  height: 24px;
+  background: linear-gradient(to bottom, #f59e0b, transparent);
+  animation: prompt-line-pulse 1.8s infinite;
+}
+
+@keyframes prompt-line-pulse {
+
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scaleY(0.7);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleY(1.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .main-tunnel-hero {
+    height: 85svh;
+    min-height: 520px;
+  }
+
+  .tunnel-hero-title {
+    font-size: 2.8rem;
+  }
+
+  .tunnel-card-item {
+    width: 140px;
   }
 }

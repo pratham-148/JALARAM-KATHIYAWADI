@@ -199,11 +199,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 4. ScrollSpy: Highlight Active Nav Link & Header Shadow
   const sectionsToTrack = [
-    { id: 'top', linkHref: '#hero' },
+    { id: 'hero', linkHref: '#introduction' },
+    { id: 'introduction', linkHref: '#introduction' },
     { id: 'menu-section', linkHref: '#menu-section' },
     { id: 'highlights-section', linkHref: '#highlights-section' },
     { id: 'outlets-section', linkHref: '#outlets-section' },
-    { id: 'purity-section', linkHref: '#purity-section' },
     { id: 'reviews-section', linkHref: '#reviews-section' }
   ];
 
@@ -226,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
     for (const sec of sectionsToTrack) {
       const el = document.getElementById(sec.id);
       if (el) {
-        const top = el.offsetTop - headerHeight - 100;
+        const top = el.offsetTop - headerHeight - 120;
         const bottom = top + el.offsetHeight;
         if (scrollPos >= top && scrollPos < bottom) {
           currentSectionId = sec.id;
@@ -234,14 +234,15 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    if (!currentSectionId && scrollPos < 400) {
-      currentSectionId = 'top';
+    if (!currentSectionId && scrollPos < 300) {
+      currentSectionId = 'introduction';
     }
 
     // Update Desktop Nav Active Link
+    const targetLinkHref = sectionsToTrack.find(s => s.id === currentSectionId)?.linkHref || '#introduction';
     desktopNavLinks.forEach(link => {
       const href = link.getAttribute('href');
-      if (href && (href === `#${currentSectionId}` || (currentSectionId === 'top' && href === '#menu-section'))) {
+      if (href === targetLinkHref) {
         link.classList.add('active');
       } else {
         link.classList.remove('active');

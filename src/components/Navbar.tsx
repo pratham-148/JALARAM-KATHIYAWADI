@@ -49,11 +49,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           : "bg-[#FAF6EE]/90 backdrop-blur-sm border-b border-[#6E171E]/15 py-3.5"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between gap-2 sm:gap-4">
         {/* Brand Logo & Name with 3D Click Animation */}
         <button
           onClick={handleLogoClick}
-          className="relative flex items-center gap-3 group text-left cursor-pointer focus:outline-none"
+          className="relative flex items-center gap-2.5 sm:gap-3 group text-left cursor-pointer focus:outline-none min-w-0 flex-1 md:flex-initial"
           aria-label="Jalaram Kathiyawadi Dhaba Home"
         >
           <div className="relative" style={{ perspective: "600px" }}>
@@ -97,13 +97,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             </motion.div>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <span className="font-extrabold text-base sm:text-lg text-[#5B1316] tracking-tight leading-tight group-hover:text-[#7A1C24] transition">
+              <span className="font-extrabold text-sm sm:text-lg text-[#5B1316] tracking-tight leading-tight group-hover:text-[#7A1C24] transition truncate">
                 {RESTAURANT_INFO.gujaratiName}
               </span>
             </div>
-            <p className="text-[10px] sm:text-xs text-[#8B232B] font-semibold tracking-wide">
+            <p className="text-[10px] sm:text-xs text-[#8B232B] font-semibold tracking-wide truncate">
               {RESTAURANT_INFO.name} • ટેસ્ટ ઓફ સૌરાષ્ટ્ર
             </p>
           </div>

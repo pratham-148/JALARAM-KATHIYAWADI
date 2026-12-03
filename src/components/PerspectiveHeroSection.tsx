@@ -385,12 +385,12 @@ export const PerspectiveHeroSection: React.FC<PerspectiveHeroSectionProps> = ({
         transition={{ duration: 0.65, delay: 0.35 }}
         className="relative z-10 max-w-2xl mx-auto w-full text-center space-y-4 pb-2"
       >
-        <div className="flex items-center justify-center gap-3 sm:gap-4 flex-wrap">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 sm:gap-4 px-2 sm:px-0">
           <motion.button
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
             onClick={onExploreMenu}
-            className="flex items-center gap-2 bg-gradient-to-r from-[#5B1316] via-[#7A1C24] to-[#5B1316] hover:from-[#7A1C24] hover:to-[#8E222B] text-[#FAF6EE] font-extrabold px-5 sm:px-6 py-3 rounded-xl shadow-lg transition-colors cursor-pointer text-xs sm:text-sm"
+            className="w-full sm:w-auto flex items-center justify-center gap-2 bg-gradient-to-r from-[#5B1316] via-[#7A1C24] to-[#5B1316] hover:from-[#7A1C24] hover:to-[#8E222B] text-[#FAF6EE] font-extrabold px-5 sm:px-6 py-3 rounded-xl shadow-lg transition-colors cursor-pointer text-xs sm:text-sm"
           >
             <Utensils className="w-4 h-4" />
             <span>Explore Menu (મેનુ જુઓ)</span>
@@ -400,7 +400,7 @@ export const PerspectiveHeroSection: React.FC<PerspectiveHeroSectionProps> = ({
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
             onClick={onOpenCallModal}
-            className="flex items-center gap-2 bg-white hover:bg-[#F3EADA] border border-[#6E171E]/35 text-[#5B1316] font-bold px-5 sm:px-6 py-3 rounded-xl shadow-md transition-colors cursor-pointer text-xs sm:text-sm"
+            className="w-full sm:w-auto flex items-center justify-center gap-2 bg-white hover:bg-[#F3EADA] border border-[#6E171E]/35 text-[#5B1316] font-bold px-5 sm:px-6 py-3 rounded-xl shadow-md transition-colors cursor-pointer text-xs sm:text-sm"
           >
             <Phone className="w-4 h-4" />
             <span>Call Outlets (શાખાઓ પર સંપર્ક)</span>

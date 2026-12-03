@@ -10,9 +10,14 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./"),
     },
   },
+  build: {
+    rollupOptions: {
+      input: path.resolve(__dirname, "app.html"),
+    },
+  },
   server: {
     port: 8080,
     host: true,
+    open: "/app.html",
   },
 });
-
